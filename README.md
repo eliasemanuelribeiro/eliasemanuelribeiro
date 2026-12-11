@@ -39,5 +39,5 @@ Focused on Information Technology, Programming Environments, and Cloud Developme
 
 ## 🚀 Philosophy
 
-> _"Code is not just about solving problems.  
-> It's about building solutions that scale, last, and generate real value."_
+> _"I Don't Get Lucky, I Make My Own Luck - Harvey Specter
+"_
