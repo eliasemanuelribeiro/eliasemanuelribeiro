@@ -21,7 +21,7 @@ Focused on Information Technology, Programming Environments, and Cloud Developme
 </p>
 
 ---
-## 🛠️ Tech Stack
+## 🛠️ Tech Skills
 
 ### Frontend
 
