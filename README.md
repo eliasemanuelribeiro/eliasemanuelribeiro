@@ -39,5 +39,4 @@ Focused on Information Technology, Programming Environments, and Cloud Developme
 
 ## 🚀 Philosophy
 
-> _"I Don't Get Lucky, I Make My Own Luck - Harvey Specter
-"_
+> _"Tudo tem o seu tempo determinado, e há tempo para todo o propósito debaixo do céu." - Eclesiastes 3:1 (ACF)_
