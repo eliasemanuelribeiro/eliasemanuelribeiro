@@ -1,12 +1,11 @@
 # Hi 👋, Im Elias Emanuel Ribeiro
 
-*Systems Analyst and Developer
-Focused on Information Technology, Programming Environments, and Cloud Development**
-🇧🇷 Brazil
+*Analista de Sistemas e Desenvolvedor com foco em Tecnologia da Informação, Ambientes de Programação e Desenvolvimento em Nuvem*
+🇧🇷 Brasil
 
 ---
 
-## 🌐 Where to find me
+## 🌐 Onde me encontrar
 
 <p align="left">
   <a href="https://github.com/eliasemanuelribeiro">
@@ -21,7 +20,7 @@ Focused on Information Technology, Programming Environments, and Cloud Developme
 </p>
 
 ---
-## 🛠️ Tech Skills
+## 🛠️ Habilidades Técnicas
 
 ### Frontend
 
@@ -35,8 +34,3 @@ Focused on Information Technology, Programming Environments, and Cloud Developme
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
-
-
-## 🚀 Philosophy
-
-> _"Tudo tem o seu tempo determinado, e há tempo para todo o propósito debaixo do céu." - Eclesiastes 3:1 (ACF)_
